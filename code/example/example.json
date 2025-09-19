@@ -1,0 +1,14 @@
+{
+    "data": {
+        "ok": ["ok.csv"],
+        "ab": ["ab.csv"]
+    },
+    "rbs": [
+        [">=", "@serious data", 0]
+    ],
+    "sampling": "oversample",
+    "columns":
+    {
+        "serious data": "serious data"
+    }
+}

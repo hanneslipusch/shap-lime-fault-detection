@@ -1,0 +1,15 @@
+{
+    "data": {
+        "ok": ["boiler60/BoilerPlant.csv"],
+        "ab@boiler-bias": ["boiler60/BoilerPlant_boiler_bias_-2.csv",
+                           "boiler60/BoilerPlant_boiler_bias_2.csv"],
+        "ab@hwp-bias": ["boiler60/BoilerPlant_hot_water_pressure_bias_-10.csv",
+                        "boiler60/BoilerPlant_hot_water_pressure_bias_10.csv"]
+    },
+    "data@unused": ["boiler60/BoilerPlant_boiler_foul_65.csv",
+                    "boiler60/BoilerPlant_boiler_PI.csv",
+                    "boiler60/BoilerPlant_hot_water_temp_bias_-2.csv",
+                    "boiler60/BoilerPlant_hot_water_temp_bias_2.csv",
+                    "…"],
+    "sampling": "oversample"
+}
